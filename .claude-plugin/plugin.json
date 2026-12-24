@@ -1,0 +1,16 @@
+{
+  "name": "silogica",
+  "displayName": "Silógica",
+  "version": "1.0.0",
+  "description": "Consulte e opere o ERP Silógica em português: estoque, clientes, propostas, compras, financeiro e suporte, com as permissões do seu usuário.",
+  "author": {
+    "name": "Silógica",
+    "email": "comercial@silogica.com.br",
+    "url": "https://silogica.com.br"
+  },
+  "homepage": "https://silogica.com.br",
+  "repository": "https://github.com/silogica-ai/silogica-plugin",
+  "privacyPolicyUrl": "https://silogica.com.br/privacidade/",
+  "license": "MIT",
+  "keywords": ["erp", "silogica", "estoque", "vendas", "compras", "financeiro"]
+}
