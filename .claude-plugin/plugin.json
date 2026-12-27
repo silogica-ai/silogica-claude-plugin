@@ -11,6 +11,8 @@
   "homepage": "https://silogica.com.br",
   "repository": "https://github.com/silogica-ai/silogica-claude-plugin",
   "privacyPolicyUrl": "https://silogica.com.br/privacidade/",
+  "documentationUrl": "https://silogica.com.br/conectar/",
+  "supportUrl": "https://portal.silogica.ai/",
   "license": "MIT",
   "keywords": ["erp", "silogica", "estoque", "vendas", "compras", "financeiro"]
 }
